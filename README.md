@@ -2,12 +2,14 @@
 
 # Vineet Kukreti
 
-**AI Engineer · Healthcare AI · Knowledge Graphs · LLM Systems**
+**AI/ML Engineer · LLM & GenAI · Healthcare AI**
 
 [![Website](https://img.shields.io/badge/vineetkukreti.in-000000?style=flat&logo=safari&logoColor=white)](https://www.vineetkukreti.in/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/vineetkukretii)
+[![Kaggle](https://img.shields.io/badge/Kaggle_Expert-20BEFF?style=flat&logo=kaggle&logoColor=white)](https://www.kaggle.com/vineetkukreti)
+[![LeetCode](https://img.shields.io/badge/LeetCode_300+-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/u/hereisvineet/)
 [![Email](https://img.shields.io/badge/vineetkukreti34@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:vineetkukreti34@gmail.com)
-[![Location](https://img.shields.io/badge/Bengaluru,_India-FF6B35?style=flat&logo=googlemaps&logoColor=white)](#)
+[![Location](https://img.shields.io/badge/Gurugram,_India-FF6B35?style=flat&logo=googlemaps&logoColor=white)](#)
 
 </div>
 
@@ -15,34 +17,53 @@
 
 ### About
 
-AI Engineer with **2 years** building production-grade healthcare AI at **Southguild Technologies** — across dermatopathology and oncology. I specialise in knowledge graphs, LLM-driven pipelines, and scalable medical data platforms that turn raw biomedical data into real clinical decisions.
+AI/ML Engineer with **3+ years shipping production GenAI in healthcare**. My clinical AI is live in **30 hospitals** — AI medical scribing in **85+ languages** (12,000+ visits), voice dictation, OCR extraction and clinical summaries — served from a multi-tenant FastAPI platform on AWS and Azure with Langfuse observability and RAGAS/DeepEval evaluation. Background in RAG, Neo4j knowledge graphs and biomedical ETL for oncology, dermatopathology and drug discovery.
 
-- **3 patents** in AI/ML from undergraduate research
-- **2 IEEE research papers** on Artificial Intelligence and Machine Learning
-- B.Tech (Hons.) CSE · ML & AI specialisation · **8.5 CGPA** — Graphic Era University
+- 🎓 M.Tech, AI & ML at **BITS Pilani** (WILP, in progress) · B.Tech, Graphic Era Hill University (8.40 CGPA)
+- 📄 **3 IEEE papers** · **3 Indian patent applications**
 
 ---
 
 ### Work
 
-**AI Engineer — Southguild Technologies** *(May 2024 – Present)*
+**AI/ML Engineer — [Akhil Systems](https://www.akhilsystems.com/)** *(Jul 2026 – Present · Gurugram)*
+<sub>Miracle HIS & Augastam EMR — HIS vendor with 600+ hospital clients</sub>
 
-- Built an LLM-driven dermatopathology retrieval system (Neo4j + NLP-to-Cypher) — **98.8% accuracy**, **5× faster** clinical insight retrieval
-- Designed unified ETL pipelines over multi-source biomedical datasets modelling gene–protein–pathway–mutation interactions for cancer research
-- Implemented LLM-assisted oncology data pipelines — cut manual processing effort by **80%**
-- Deployed scalable microservices with FastAPI + Docker for real-time medical AI applications
+- **AI medical scribe** live in **30 hospitals**, **12,000+ visits**: transcribes doctor–patient conversations in 85+ languages and fills complaints, vitals, diagnoses and medications into the right EMR sections
+- **Voice dictation** into any EMR section; **OCR extraction** of fields and tables from prescriptions and discharge summaries
+- Clinical summarisation: visit summaries with red flags, 48-hour inpatient handovers, discharge summaries
+- **Care Gaps**, **Smart Lab Reports** over LIMS, natural-language **Q&A over live hospital data**, **FaceGate** face recognition
+- Designed the **multi-tenant AI platform** (FastAPI, MCP): rule engines for clinical facts, LLMs for narrative and extraction, doctor review + audit trail on every output
+- Deployment on **AWS & Azure ML** (Docker, Redis) with **Langfuse** tracing, **RAGAS/DeepEval** evals and cost dashboards
+
+**AI/ML Engineer — South Guild Tech** *(Feb 2024 – Jul 2026 · Bengaluru)*
+
+- **[PathAssist](https://pathassist.ai/)** (US dermatopathology): LLM + Neo4j knowledge graph, NL-to-Cypher at **98% accuracy** with vector-search RAG
+- **[Navya Network](https://www.navyanetwork.com/)** (oncology): LLM pipelines extracting **100+ structured attributes per patient**
+- **[Qureator](https://qureator.com/)** (drug discovery): async ETL across Reactome, BioGRID, STRING, OmniPath into a biomedical knowledge graph
+- **Pidilite** enterprise RAG over SharePoint (Qdrant) · **Mahajan & Aibara** Excel → 16+ bank formats
+- Extraction pipelines **cut manual effort by up to 80%**
+
+**Machine Learning Intern — Teknocrat Services (UK)** *(Oct 2023 – Feb 2024 · Remote)*
 
 ---
 
 ### Projects
 
-**Healthcare AI (Production)**
+**Healthcare AI (South Guild, production)**
 
 | Project | What it does | Stack |
 |---------|-------------|-------|
-| **PathAssist** | Clinician-validated dermatopathology retrieval system — NLP-to-Cypher over Neo4j knowledge graphs. **98.8% accuracy** (88/89). Validated by clinicians, presented at a medical conference. | Python, Neo4j, FastAPI, Docker, Claude API, Cohere, OpenAI |
+| **PathAssist** | Clinician-validated dermatopathology retrieval system — NLP-to-Cypher over Neo4j knowledge graphs. **98% accuracy**. Validated by clinicians, presented at a medical conference. | Python, Neo4j, FastAPI, Docker, Claude API, Cohere, OpenAI |
 | **Target Discovery ETL** | Unified ETL pipeline for gastric cancer drug-target discovery — models gene–protein–pathway–mutation journeys over **100k+ records**. Improved biomedical data accessibility by **65%**. | Python, Neo4j, PostgreSQL, MongoDB |
 | **Navya Medical AI Pipeline** | LLM-assisted oncology pipeline automating patient data extraction, structuring, and classification. **80% reduction** in manual effort across clinical datasets. | Python, Neo4j, MongoDB, AsyncIO, Docker, Claude API |
+
+**Research — Kafal AI** · [Live demo](https://kafal-ai.politesea-ecd27702.uksouth.azurecontainerapps.io/)
+
+Garhwali ↔ Hindi neural machine translation built from scratch for an endangered Himalayan language with no public parallel corpus.
+- **12,890-pair** parallel corpus from archival grammar, literature and native-speaker elicitation; zero cross-split leakage, SHA-256 dataset manifests
+- **chrF++ 91.7 / BLEU 84.4** on held-out test (mT5-small V4, 85 ms latency); external IndicGenBench eval driving V5
+- Fine-tuned mT5, byT5, NLLB-600M and QLoRA adapters · FastAPI + React workspace with annotation studio · 125 tests
 
 **Open Source & Side Projects**
 
@@ -53,7 +74,7 @@ AI Engineer with **2 years** building production-grade healthcare AI at **Southg
 | [**dsa-tracker**](https://github.com/vineetkukreti/dsa-tracker) | AI-powered DSA interview prep tracker — React 19 + FastAPI + SQLite |
 | [**sharepoint-rag**](https://github.com/vineetkukreti/sharepoint-rag) | RAG pipeline over SharePoint knowledge bases |
 | [**Rajniti**](https://github.com/vineetkukreti/Rajniti) | Know who your vote goes to — political transparency tool for India |
-| [**coolkit**](https://github.com/vineetkukreti/coolkit) | AI career/outreach toolkit with pluggable cloud LLMs (NVIDIA, Gemini) |
+| [**coolkit**](https://github.com/vineetkukreti/coolkit) | CareerKit — job-search automation across 120+ sources: LLM extraction, scoring, auto-apply, outreach |
 
 **Healthcare & Biomedical Research**
 
@@ -85,16 +106,19 @@ AI Engineer with **2 years** building production-grade healthcare AI at **Southg
 ### Stack
 
 ```
-AI / ML          LLMs · NLP · Knowledge Graphs · RAG · Prompt Engineering
-                 Claude API · OpenAI · Cohere
+GenAI / LLM      LLMs · RAG · AI Agents · LangChain · LangGraph · MCP · Prompt Engineering
+                 OpenAI · Claude · Gemini · Cohere
 
-Graph & Data     Neo4j · NLP-to-Cypher · PostgreSQL · MongoDB · ETL Pipelines
+Eval & Obs.      Langfuse · RAGAS · DeepEval · LLM-as-judge · Golden datasets
 
-Backend          Python · FastAPI · AsyncIO · Docker · Microservices
+ML & Speech      PyTorch · Hugging Face · QLoRA · NLP · CV · Speech-to-text · OCR
 
-Frontend         React 19 · Vite · TailwindCSS · Zustand · React Query
+Data             Qdrant · Pinecone · MongoDB Atlas · Neo4j/Cypher · PostgreSQL · ETL
 
-Domains          Healthcare AI · Dermatopathology · Oncology · Biomedical Data
+Backend & Cloud  Python · FastAPI · asyncio · Django · Redis · Docker · CI/CD
+                 AWS · Azure ML · GCP
+
+Healthcare       EMR/HIS · Clinical NLP · Clinical documentation · LIMS · Oncology
 ```
 
 ---
@@ -112,9 +136,10 @@ Domains          Healthcare AI · Dermatopathology · Oncology · Biomedical Dat
 
 ### Research & Recognition
 
-- **3 patents** — AI/ML applications developed during undergraduate research
-- **2 IEEE conference papers** — International Conferences on Artificial Intelligence and Machine Learning
-- **PMSS Scholarship** — Prime Minister's Scholarship Scheme, awarded for academic excellence
+- **3 IEEE papers (2023–24)** — [10544571](https://ieeexplore.ieee.org/document/10544571) · [10099565](https://ieeexplore.ieee.org/document/10099565) · [10112145](https://ieeexplore.ieee.org/document/10112145)
+- **3 Indian patent applications**, incl. *SUPERB: A Vision Tool for Blind & Low-Vision People* (202211059770 A)
+- **Kaggle Notebooks Expert** · built the official website for the **22nd Asian Physics Olympiad** (224 students, 27+ countries)
+- **PMSS Scholarship** — Prime Minister's Scholarship Scheme
 
 ---
 
