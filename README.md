@@ -45,6 +45,8 @@ AI/ML Engineer with **3+ years shipping production GenAI in healthcare**. My cli
 
 **ML / AI Engineer — Teknocrat Services (UK)** *(Oct 2023 – Feb 2024 · Full-time · Remote)*
 
+**Data Scientist — Insignia Consultancy Solutions** *(Jul 2023 – Oct 2023 · Full-time)*
+
 ---
 
 ### Projects
