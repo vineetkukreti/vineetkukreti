@@ -43,7 +43,7 @@ AI/ML Engineer with **3+ years shipping production GenAI in healthcare**. My cli
 - **Pidilite** enterprise RAG over SharePoint (Qdrant) · **Mahajan & Aibara** Excel → 16+ bank formats
 - Extraction pipelines **cut manual effort by up to 80%**
 
-**Machine Learning Intern — Teknocrat Services (UK)** *(Oct 2023 – Feb 2024 · Remote)*
+**ML / AI Engineer — Teknocrat Services (UK)** *(Oct 2023 – Feb 2024 · Full-time · Remote)*
 
 ---
 
